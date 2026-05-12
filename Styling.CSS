@@ -1,0 +1,13 @@
+.title {
+  background: linear-gradient(to right, red, blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  size: 40px;
+  text-align: center;
+}
+.bg{
+    height:fit-content;
+    width:fit-content;
+    background: linear-gradient(to right,rgb(255, 75, 75),rgb(0, 140, 255),
+    rgb(44, 187, 0),rgb(252, 165, 3),rgb(211, 199, 38));
+}
